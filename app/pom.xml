@@ -14,13 +14,13 @@
 
     <properties>
         <java.version>25</java.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <tokenSupport.version>7.1.0</tokenSupport.version>
         <springdoc.version>3.2.1</springdoc.version>
         <spring-cloud.version>5.0.3</spring-cloud.version>
         <logback.logstash.version>9.0</logback.logstash.version>
         <spring-mockk.version>5.0.1</spring-mockk.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <ung-sak.version>9.0.6</ung-sak.version>
         <ung-brukerdialog-api.version>1.2.6</ung-brukerdialog-api.version>
         <fp-sak.version>2.8.0</fp-sak.version>
@@ -31,7 +31,7 @@
         <tms-mikrofrontend-builder.version>3.0.0</tms-mikrofrontend-builder.version>
         <sif-abac-kontrakt.version>1.15.0</sif-abac-kontrakt.version>
         <prosessering-core.version>2.20261102130928_50eba5f</prosessering-core.version>
-        <google-cloud-bigquery.version>2.76.0</google-cloud-bigquery.version>
+        <google-cloud-bigquery.version>2.77.0</google-cloud-bigquery.version>
     </properties>
     <dependencies>
 
